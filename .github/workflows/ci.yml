@@ -15,7 +15,7 @@ jobs:
       fail-fast: false
       matrix:
         os: [ubuntu-latest, macos-latest, windows-latest]
-        python: ["3.13", "3.14", "3.14t"]
+        python: ["3.12", "3.13", "3.14", "3.14t"]
     env:
       UV_PYTHON: ${{ matrix.python }}
     steps:

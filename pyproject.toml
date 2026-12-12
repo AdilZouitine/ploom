@@ -1,9 +1,9 @@
 [project]
 name = "ploom"
-version = "0.1.1"
+version = "0.2.0"
 description = "Deterministic concurrency model checking for Python, inspired by Loom."
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.12"
 license = "Apache-2.0"
 license-files = ["LICENSE"]
 authors = [{ name = "Adil Zouitine" }]
@@ -18,6 +18,7 @@ classifiers = [
     "Framework :: Pytest",
     "Intended Audience :: Developers",
     "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
     "Programming Language :: Python :: Free Threading :: 3 - Stable",
@@ -63,13 +64,13 @@ docs = [
 required-version = ">=0.11.3"
 
 [tool.ty.environment]
-python-version = "3.13"
+python-version = "3.12"
 
 [tool.ty.rules]
 all = "error"
 
 [tool.ruff]
-target-version = "py313"
+target-version = "py312"
 line-length = 100
 src = ["src"]
 

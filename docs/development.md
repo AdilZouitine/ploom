@@ -71,7 +71,7 @@ Linux CI.
 
 ## CI reporting
 
-The existing Linux/macOS/Windows matrix runs standard CPython 3.13 and 3.14 and
+The existing Linux/macOS/Windows matrix runs standard CPython 3.12, 3.13, and 3.14 and
 free-threaded CPython 3.14. Hypothesis has no 3.13t wheel, so 3.13t is not tested.
 Coverage XML is uploaded to Codecov; failed-run traces are retained
 as workflow artifacts. Separate jobs build the docs and run CodSpeed benchmarks.
