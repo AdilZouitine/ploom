@@ -3,7 +3,7 @@
 [![CI](https://github.com/AdilZouitine/ploom/actions/workflows/ci.yml/badge.svg)](https://github.com/AdilZouitine/ploom/actions/workflows/ci.yml)
 [![Coverage](https://codecov.io/gh/AdilZouitine/ploom/graph/badge.svg)](https://codecov.io/gh/AdilZouitine/ploom)
 [![CodSpeed](https://img.shields.io/endpoint?url=https://codspeed.io/badge.json)](https://app.codspeed.io/AdilZouitine/ploom)
-[![Python](https://img.shields.io/badge/python-3.13%20%7C%203.14%20%7C%20free--threaded-blue)](https://docs.python.org/3/howto/free-threading-python.html)
+[![Python](https://img.shields.io/badge/python-3.12%20%7C%203.13%20%7C%203.14%20%7C%20free--threaded-blue)](https://docs.python.org/3/howto/free-threading-python.html)
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](https://github.com/AdilZouitine/ploom/blob/main/LICENSE)
 [![Ruff](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json)](https://github.com/astral-sh/ruff)
 [![uv](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/uv/main/assets/badge/v0.json)](https://github.com/astral-sh/uv)
@@ -155,7 +155,7 @@ at most two preemptions.
 | Queues | FIFO `Queue` of immutable values, bounded capacity, nonblocking operations, `task_done`/`join` |
 | Shared state | `SharedCell` reads and writes of immutable values, `yield_now()` |
 | Entry points | Python API, pytest fixture, `python -m ploom` |
-| Interpreters | Standard CPython 3.13 and 3.14, free-threaded CPython 3.14 |
+| Interpreters | Standard CPython 3.12, 3.13, and 3.14, free-threaded CPython 3.14 |
 
 Ploom sees only ploom operations, and it models them as sequentially consistent.
 It does not see native `threading` or `queue` operations, I/O, or weak-memory effects.
